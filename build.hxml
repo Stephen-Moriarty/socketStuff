@@ -1,0 +1,8 @@
+--debug
+-lib hxcpp-debug-server
+--main Server
+--neko server.n
+--next
+--debug
+--main Client
+--neko client.n
